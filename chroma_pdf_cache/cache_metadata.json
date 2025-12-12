@@ -1,0 +1,42 @@
+{
+  "274066e7fd862ab357c04d2b2cd3b444edc2a4d7280b5d3c1e77a874fa76f908": {
+    "file_path": "C:\\Users\\902_20\\AppData\\Local\\Temp\\gradio\\1784a8eab235d824ca1e76b07803a76d5a16bb9cc1a0075672c932997ccbb9c7\\20250910_AI 현황 보고서.pdf",
+    "file_name": "20250910_AI 현황 보고서.pdf",
+    "mtime": 1765507610.3977108,
+    "collection_name": "pdf_cache_274066e7fd862ab3",
+    "num_chunks": 330,
+    "num_pages": 222
+  },
+  "f0ad1cfa5773f912b2154840f613e54cc0cd51647388565c5c739307851428ba": {
+    "file_path": "C:\\Users\\902_20\\AppData\\Local\\Temp\\gradio\\772f4df01dd594349a430ccab89e35373888a9c4bdd3ebfa4ade30d848975428\\20251212110201.pdf",
+    "file_name": "20251212110201.pdf",
+    "mtime": 1765507610.4064672,
+    "collection_name": "pdf_cache_f0ad1cfa5773f912",
+    "num_chunks": 7,
+    "num_pages": 1
+  },
+  "7a55f32afacb19e381219647c6a2bdc9c78ed16f76096796595580c711d23325": {
+    "file_path": "C:\\Users\\902_20\\AppData\\Local\\Temp\\gradio\\38bfc314a37a41762d6b8c74167fbdb7070e7549a489f534ac69f87b21d31147\\A Case Study with Locally Deployed Ollama Models .pdf",
+    "file_name": "A Case Study with Locally Deployed Ollama Models .pdf",
+    "mtime": 1765507610.4241283,
+    "collection_name": "pdf_cache_7a55f32afacb19e3",
+    "num_chunks": 86,
+    "num_pages": 24
+  },
+  "d43429391752b8b6ee3ca93ee8904dbb141d06ef9043359b7074e4007a193365": {
+    "file_path": "C:\\Users\\902_20\\AppData\\Local\\Temp\\gradio\\8d158b3bc4631b186fb9a1b620f511fa3b10ebd5b52316483367b489d49aa61c\\samilpwc_industry-outlook2026.pdf",
+    "file_name": "samilpwc_industry-outlook2026.pdf",
+    "mtime": 1765507610.4744136,
+    "collection_name": "pdf_cache_d43429391752b8b6",
+    "num_chunks": 120,
+    "num_pages": 76
+  },
+  "1498f28cdba1b7d478f62a8ffa919b2105554fa316a6098ab11ac2866e0fd449": {
+    "file_path": "C:\\Users\\902_20\\AppData\\Local\\Temp\\gradio\\f6c99570419b5432a9b3573a0f906ef39a64c6352a4c1fbf3c2e0c11083b9ac9\\삼정KPMG-AI에이전트-20250908.pdf.coredownload.inline.pdf.pdf",
+    "file_name": "삼정KPMG-AI에이전트-20250908.pdf.coredownload.inline.pdf.pdf",
+    "mtime": 1765507610.5804305,
+    "collection_name": "pdf_cache_1498f28cdba1b7d4",
+    "num_chunks": 78,
+    "num_pages": 43
+  }
+}
